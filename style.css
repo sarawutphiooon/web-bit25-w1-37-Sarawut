@@ -1,0 +1,155 @@
+/* ==========================================
+   RESET
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   BODY
+   ========================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f0f2f5;
+    color: #111;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 16px;
+}
+
+/* ==========================================
+   HEADINGS
+   ========================================== */
+h1, h2 {
+    font-size: 22px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 16px;
+}
+
+/* ==========================================
+   NAV BUTTON — ปุ่มนำทางพร้อม bounce
+   ========================================== */
+.nav-btn {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 10px 22px;
+    background-color: #111;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+/* เมื่อ hover จะเล่น animation bounce 1 ครั้ง */
+.nav-btn:hover {
+    animation: bounce 0.5s ease;
+    color: #fff;
+    text-decoration: none;
+}
+
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    30%  { transform: translateY(-10px); }
+    60%  { transform: translateY(-4px); }
+    80%  { transform: translateY(-7px); }
+    100% { transform: translateY(0); }
+}
+
+/* ==========================================
+   FORM
+   ========================================== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 360px;
+    margin-bottom: 24px;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111;
+}
+
+input[type="number"] {
+    padding: 12px 14px;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+input[type="number"]:focus {
+    border-color: #111;
+}
+
+input[type="submit"] {
+    padding: 12px;
+    background-color: #111;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+input[type="submit"]:hover {
+    background-color: #444;
+}
+
+hr {
+    width: 100%;
+    max-width: 360px;
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 16px 0;
+}
+
+/* ==========================================
+   RESULT — กล่องตารางผลลัพธ์
+   ========================================== */
+.result-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+/* Grid 3 คอลัมน์ = 12 ช่อง พอดี */
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+    max-width: 360px;
+}
+
+.result-box {
+    padding: 16px 8px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+}
