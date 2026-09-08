@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>แม่สูตรคูณ (For loop)</title>
+    <title>แม่สูตรคูณ (While loop)</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,12 +33,14 @@
         echo '<p class="result-title">สูตรคูณแม่ ' . $num . '</p>';
         echo '<div class="result-grid">';
 
-        for ($i = 1; $i <= 12; $i++) {
+        $i = 1;
+        while ($i <= 12) {
             $result = $num * $i;
             $color = $colors[($i - 1) % 7];
             echo '<div class="result-box" style="background-color:' . $color . ';">';
             echo "$num × $i = $result";
             echo '</div>';
+            $i++;
         }
 
         echo '</div>';
